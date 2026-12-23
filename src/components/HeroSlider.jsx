@@ -66,7 +66,7 @@ export default function HeroSlider() {
       onKeyDown={handleKeyDown}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="relative h-screen h-dvh min-h-[520px] w-full overflow-hidden bg-[#0e1f1e] focus:outline-none"
+      className="relative aspect-[16/9] w-full overflow-hidden bg-[#0e1f1e] focus:outline-none sm:aspect-[19/9] lg:aspect-auto lg:h-screen lg:h-dvh lg:min-h-[520px]"
     >
       {/* Slides Track */}
       <div
@@ -97,7 +97,7 @@ export default function HeroSlider() {
         type="button"
         onClick={handlePrev}
         aria-label="Previous slide"
-        className="absolute left-3 top-1/2 z-20 size-9 -translate-y-1/2 cursor-pointer rounded-full transition-transform duration-200 hover:scale-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:left-6 sm:size-11 lg:left-8"
+        className="absolute left-3 top-1/2 z-20 size-8 -translate-y-1/2 cursor-pointer rounded-full transition-transform duration-200 hover:scale-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:left-6 sm:size-10 lg:left-8 lg:size-11"
       >
         <img
           src={ASSETS.heroArrowLeft}
@@ -112,7 +112,7 @@ export default function HeroSlider() {
         type="button"
         onClick={handleNext}
         aria-label="Next slide"
-        className="absolute right-3 top-1/2 z-20 size-9 -translate-y-1/2 cursor-pointer rounded-full transition-transform duration-200 hover:scale-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:right-6 sm:size-11 lg:right-8"
+        className="absolute right-3 top-1/2 z-20 size-8 -translate-y-1/2 cursor-pointer rounded-full transition-transform duration-200 hover:scale-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:right-6 sm:size-10 lg:right-8 lg:size-11"
       >
         <span className="block size-full rotate-180 -scale-y-100">
           <img
@@ -128,7 +128,7 @@ export default function HeroSlider() {
       <div
         role="tablist"
         aria-label="Choose hero slide"
-        className="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 sm:bottom-7"
+        className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 sm:bottom-5 lg:bottom-7"
       >
         {HERO_SLIDES.map((slide, index) => {
           const isActive = index === activeIndex;

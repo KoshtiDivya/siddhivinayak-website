@@ -41,7 +41,7 @@ export default function Navbar() {
   return (
     <header
       ref={navRef}
-      className="fixed left-0 right-0 top-0 z-50 w-full"
+      className="sticky top-0 z-50 w-full lg:fixed lg:left-0 lg:right-0 lg:top-0"
     >
       {/* Top Heading Line: smoothly collapses when scrolled and expands back at top */}
       <div
