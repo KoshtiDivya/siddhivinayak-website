@@ -25,6 +25,8 @@ export default function TeamSection() {
                 <img
                   src={member.image}
                   alt={member.name}
+                  loading="lazy"
+                  decoding="async"
                   className="size-full rounded-t-[5px] object-contain object-bottom transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               </div>

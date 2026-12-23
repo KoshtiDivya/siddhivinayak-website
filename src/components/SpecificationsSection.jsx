@@ -12,6 +12,8 @@ export default function SpecificationsSection() {
         src={ASSETS.specsBg}
         alt=""
         aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         className="pointer-events-none absolute inset-0 size-full object-cover opacity-[0.07]"
       />
 
@@ -33,6 +35,8 @@ export default function SpecificationsSection() {
                 <img
                   src={spec.image}
                   alt={`${spec.title} chemical structure`}
+                  loading="lazy"
+                  decoding="async"
                   className="size-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               </div>

@@ -84,6 +84,8 @@ export default function HeroSlider() {
               alt={slide.alt}
               className="size-full object-cover"
               loading={index === 0 ? 'eager' : 'lazy'}
+              fetchPriority={index === 0 ? 'high' : 'low'}
+              decoding="async"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-black/15" />
           </div>

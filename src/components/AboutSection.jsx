@@ -10,6 +10,8 @@ export default function AboutSection() {
               <img
                 src={ASSETS.welcomeImg}
                 alt="Shiddhivinayak Enterprise team collaborating"
+                loading="lazy"
+                decoding="async"
                 className="h-[300px] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] sm:h-[380px] lg:h-[480px]"
               />
             </div>

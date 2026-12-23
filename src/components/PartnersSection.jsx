@@ -25,6 +25,8 @@ export default function PartnersSection() {
                 <img
                   src={partner.image}
                   alt={partner.name}
+                  loading="lazy"
+                  decoding="async"
                   className="max-h-[75%] max-w-[75%] object-contain transition-transform duration-300 ease-out group-hover:scale-110"
                 />
               </div>

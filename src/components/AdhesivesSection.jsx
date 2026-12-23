@@ -10,6 +10,8 @@ export default function AdhesivesSection() {
               <img
                 src={ASSETS.adhesivesDiagram}
                 alt="Industrial adhesives application breakdown"
+                loading="lazy"
+                decoding="async"
                 className="h-[220px] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] sm:h-[270px] lg:h-[300px]"
               />
             </div>

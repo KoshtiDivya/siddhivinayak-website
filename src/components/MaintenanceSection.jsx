@@ -11,6 +11,8 @@ export default function MaintenanceSection() {
         src={ASSETS.maintenanceBg}
         alt=""
         aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         className="pointer-events-none absolute inset-0 size-full object-cover opacity-[0.08]"
       />
 

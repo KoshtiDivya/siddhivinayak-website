@@ -129,6 +129,8 @@ export default function Navbar() {
             <img
               src={ASSETS.logo}
               alt="Shiddhivinayak Enterprise — Quality Beyond Expectation"
+              fetchPriority="high"
+              decoding="sync"
               className={`w-auto object-contain transition-all duration-300 ease-in-out ${
                 isSticky ? 'h-11' : 'h-12 lg:h-14'
               }`}

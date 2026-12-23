@@ -90,6 +90,8 @@ export default function ServicesSection() {
                   <img
                     src={service.image}
                     alt={service.title}
+                    loading="lazy"
+                    decoding="async"
                     className={`size-full transition-transform duration-500 ease-out group-hover:scale-105 ${service.imagePositionClass}`}
                   />
                   <div className="absolute -bottom-0 left-3 flex size-14 items-center justify-center bg-[#1d6e6a] shadow-md transition-all duration-300 ease-out group-hover:scale-105 group-hover:bg-[#155552] sm:size-16">
